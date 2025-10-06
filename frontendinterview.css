@@ -1,0 +1,304 @@
+/* --------------------- RESET --------------------- */
+* {
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  box-sizing: border-box; /* Include padding/border in element width/height */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Global font */
+}
+
+body {
+  line-height: 1.6; /* Improve readability */
+  color: #333; /* Default text color */
+  background-color: #fff; /* Page background */
+}
+
+/* --------------------- NAVBAR --------------------- */
+header {
+  background: #fff; /* Navbar background */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Subtle shadow */
+  position: sticky; /* Stick to top on scroll */
+  top: 0; /* Position at top */
+  z-index: 1000; /* Stay above other elements */
+}
+
+.navbar {
+  display: flex; /* Flex container */
+  justify-content: space-between; /* Logo left, menu right */
+  align-items: center; /* Vertical alignment */
+  padding: 1rem 5%; /* Space inside navbar */
+}
+
+/* Logo Section */
+.logo {
+  display: flex; /* Flex layout for logo image + text */
+  align-items: center; /* Align vertically */
+  gap: 10px; /* Space between logo and text */
+}
+
+.company-logo {
+  width: 55px; /* Logo width */
+  height: 55px; /* Logo height */
+  object-fit: contain; /* Keep aspect ratio */
+}
+
+.logo-text {
+  display: flex; /* Flex container */
+  flex-direction: column; /* Stack name + tagline vertically */
+  justify-content: center; /* Center vertically */
+  line-height: 1.2; /* Adjust line height */
+}
+
+.company-name {
+  font-size: 1.4rem; /* Font size */
+  font-weight: bold; /* Bold text */
+  color: #000; /* Black text */
+}
+
+.tagline {
+  font-size: 0.85rem; /* Smaller font */
+  font-weight: 400; /* Normal weight */
+  color: #000; /* Black text */
+  margin-top: 2px; /* Small space above tagline */
+}
+
+/* Navigation menu */
+nav ul {
+  display: flex; /* Horizontal menu */
+  list-style: none; /* Remove bullets */
+  gap: 1.5rem; /* Space between menu items */
+}
+
+nav ul li a {
+  text-decoration: none; /* Remove underline */
+  color: #333; /* Default link color */
+  font-weight: 500; /* Medium weight */
+  transition: color 0.3s ease; /* Smooth hover */
+}
+
+nav ul li a:hover {
+  color: #d90429; /* Red on hover */
+}
+
+/* --------------------- BUTTONS --------------------- */
+.btn {
+  background: #fff; /* White button */
+  color: #e63946; /* Red text */
+  padding: 0.6rem 1.2rem; /* Padding */
+  border-radius: 25px; /* Rounded button */
+  text-decoration: none; /* Remove underline */
+  font-size: 0.9rem; /* Font size */
+  font-weight: 600; /* Bold text */
+  border: 2px solid #e63946; /* Red border */
+  box-shadow: 0 0 8px rgba(230, 57, 70, 0.3); /* Shadow */
+  transition: all 0.3s ease; /* Smooth hover */
+}
+
+.btn:hover {
+  background: #e63946; /* Red background on hover */
+  color: #fff; /* White text */
+}
+
+.btn.secondary {
+  background: #e63946; /* Red background */
+  color: #fff; /* White text */
+  border: none; /* Remove border */
+}
+
+.btn.secondary:hover {
+  background: #111; /* Dark hover */
+}
+
+/* --------------------- BOX (What You Get) --------------------- */
+.box {
+  display: block; /* Block element */
+  width: fit-content; /* Width fits content */
+  margin: 2rem auto; /* Centered horizontally */
+  padding: 7px 25px; /* Padding */
+  background-color: #f7c8cc; /* Light pink background */
+  color: black; /* Text color */
+  font-weight: 600; /* Bold text */
+  text-align: center; /* Center text */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(230, 57, 70, 0.15); /* Shadow */
+}
+
+/* --------------------- HERO SECTION --------------------- */
+.hero {
+  background: linear-gradient(to right, #ffdee9, #ff9ac2); /* Gradient background */
+  display: flex; /* Flex container */
+  align-items: center; /* Vertical alignment */
+  justify-content: space-between; /* Space between text and image */
+  padding: 3rem 5%; /* Padding around hero */
+  flex-wrap: wrap; /* Wrap content on small screens */
+}
+
+.hero-text {
+  max-width: 500px; /* Max width for text */
+}
+
+.hero-text h1 {
+  font-size: 2.5rem; /* Heading size */
+  font-weight: 700; /* Bold */
+  margin-bottom: 1rem; /* Space below */
+}
+
+.hero-text h1 span {
+  color: #d90429; /* Highlight specific word */
+}
+
+.hero-text p {
+  font-size: 1rem; /* Paragraph size */
+  margin-bottom: 1.5rem; /* Space below */
+  color: #444; /* Dark gray text */
+}
+
+.hero-buttons {
+  display: flex; /* Horizontal buttons */
+  gap: 1rem; /* Space between buttons */
+}
+
+.hero-img {
+  position: relative; /* For absolute cards inside */
+  flex: 1; /* Take remaining space */
+  display: flex; /* Center image */
+  justify-content: center;
+}
+
+.hero-img img {
+  max-width: 400px; /* Max image width */
+  width: 100%; /* Full width responsive */
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Shadow */
+}
+
+/* Rating Card over Image */
+.rating-card {
+  position: absolute; /* Positioned over image */
+  top: 20px; /* From top */
+  left: 20px; /* From left */
+  background: #fff; /* White background */
+  padding: 1rem 1.2rem; /* Padding */
+  border-radius: 12px; /* Rounded corners */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Shadow */
+  text-align: left; /* Align text left */
+  min-width: 200px; /* Minimum width */
+}
+
+.rating-card h3 {
+  font-size: 1rem; /* Text size */
+  margin-bottom: 0.3rem; /* Small space */
+  color: #01d347; /* Green color */
+}
+
+/* Resume Card */
+.rating-resume {
+  position: absolute; /* Over image */
+  bottom: 20px; /* From bottom */
+  right: 20px; /* From right */
+  background: #fff; /* White background */
+  padding: 1rem 1.2rem; /* Padding */
+  border-radius: 12px; /* Rounded corners */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Shadow */
+  text-align: left; /* Align text left */
+  min-width: 200px; /* Minimum width */
+}
+
+.rating-resume img {
+  max-width: 50px; /* Image size */
+  width: 50px;
+  border-radius: 10px; /* Rounded */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Shadow */
+}
+
+.rating-resume span{
+    align-items: center; /* Align inline items */
+}
+
+.rating-star{
+  font-size: 1.4rem; /* Star size */
+  font-weight: bold; /* Bold */
+  color: #000; /* Black */
+}
+
+.instructor {
+  font-size: 0.85rem; /* Text size */
+  font-weight: 400; /* Normal weight */
+  color: #000; /* Black */
+  margin-top: 2px; /* Space above */
+}
+
+/* --------------------- FEATURES SECTION --------------------- */
+.features {
+  text-align: center; /* Center all text */
+  padding: 3rem 5%; /* Padding */
+  background: #fff; /* White background */
+}
+
+.features h2 {
+  font-size: 1.8rem; /* Heading size */
+  margin-bottom: 1rem; /* Space below */
+}
+
+.feature-grid {
+  display: grid; /* CSS Grid layout */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive columns */
+  gap: 2rem; /* Space between cards */
+  margin-top: 2rem; /* Space above grid */
+}
+
+.feature-card {
+  padding: 1.5rem; /* Padding inside card */
+  background: #f9f9f9; /* Light gray background */
+  border-radius: 12px; /* Rounded corners */
+  text-align: center; /* Center text */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover */
+}
+
+.feature-card:hover {
+  transform: translateY(-5px); /* Lift card on hover */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* Shadow on hover */
+}
+
+.feature-img {
+  width: 80px; /* Image size */
+  height: 80px;
+  object-fit: contain; /* Keep aspect ratio */
+  margin-bottom: 1rem; /* Space below image */
+}
+
+.feature-card h3 {
+  font-size: 1.2rem; /* Card heading */
+  margin-bottom: 0.5rem;
+  color: #000; /* Black */
+}
+
+.feature-card p {
+  font-size: 0.95rem; /* Paragraph text */
+  color: #444; /* Gray text */
+}
+
+/* --------------------- RESPONSIVE DESIGN --------------------- */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column-reverse; /* Stack text + image vertically */
+    text-align: center; /* Center all text */
+  }
+
+  .hero-text {
+    max-width: 100%; /* Full width */
+  }
+
+  .hero-buttons {
+    justify-content: center; /* Center buttons */
+  }
+
+  .hero-img img {
+    width: 80%; /* Shrink image on mobile */
+  }
+
+  .rating-card {
+    top: 10px; /* Smaller top offset */
+    left: 10px; /* Smaller left offset */
+    transform: scale(0.9); /* Scale down card */
+  }
+}
